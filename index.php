@@ -88,7 +88,7 @@
     $movie = new Movie();
     $datas = $movie->getAllMovies();
     foreach ($datas as $data) {
-      ?>
+    ?>
       <a class="card" href="crud/moviedetail.php?id=<?= "$data[id]" ?>">
         <div class="card-image-container">
           <img class="card-image" src="images/<?= "$data[cover] " ?>" />
@@ -105,7 +105,7 @@
           </div>
         </div>
       </a>
-      <?php
+    <?php
     }
     ?>
   </div>
